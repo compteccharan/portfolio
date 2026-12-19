@@ -1,0 +1,54 @@
+body{
+    margin : 0;
+    min-height: 100vh;
+    background: linear-gradient(180deg,#1E3A38 0%,#172F2C 38%,#101E1D 74%,#090E10 100%);
+    box-sizing: border-box;
+    padding: 40px;
+};
+
+.landing-frame{
+    min-height: calc(100vh-80px);
+    border: 2px solid rgba(198,178,138,0.28);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+}
+
+.overline{
+    text-align: center;
+    color: #DFC69B;
+    size: 40px;
+    line-height: 42px;
+    font-style: normal;
+    font-weight: 500;
+    letter-spacing: 32%;
+}
+
+.portfolio-title{
+    color: #f3e9d3;
+    text-align: center;
+    size: 226px;
+    font-weight: 900;
+
+}
+
+.closing-rule{
+    color: rgba(223,198,155,0.73);
+    width: 871px;
+    height: 2;
+}
+
+.explore{
+    align-items: center;
+    text-align: center;
+    background:linear-gradient(180deg,#D6B45D,#FFC739);
+    width: 221px;
+    height: 94px;
+    border-radius: 494;
+    border: 1px solid #D6B45D;
+    padding: 15px;
+
+}
