@@ -67,3 +67,18 @@
     font-weight: 400;
     margin: 10px 0;
 }
+
+@media (max-width: 768px){
+    .project-card{
+        padding: 20px;
+    }
+    .proj-title{
+        font-size: 22px;
+    }
+    .proj-link{
+        font-size: 15px;
+    }
+    .proj-content{
+        font-size: 17px;
+    }
+}
