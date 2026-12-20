@@ -1,0 +1,109 @@
+body{
+    color:#F3E9D3;
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(180deg,#1E3A38 0%,#172F2C 38%,#101E1D 74%,#090E10 100%);
+    box-sizing: border-box;
+    padding: 40px;
+    font-family: "Inter", sans-serif;
+}
+
+.nav-bar{
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    flex-direction: row;
+    gap:13px;
+    margin: 32px auto 64px;
+    background: rgba(29,32,32,0.75);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 999px;
+    padding: 6px 8px;
+}
+
+.nav-link{
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 18px;
+    border-radius: 999px;
+    color: #F3E9D3;
+}
+
+.nav-link.active{
+    background: rgba(30,58,56,0.7);
+    border: 1px solid rgba(198,178,138,0.35);
+}
+
+.nav-link:hover{
+    background: rgba(255,255,255,0.06);
+}
+
+.header{
+    margin-bottom: 40px;
+}
+
+.title{
+    font-family: "Inter",sans-serif, "Iceberg";
+    font-weight: 700;
+    margin: 0 0 10px;
+    font-size: 44px;
+}
+
+.subtitle{
+    font-family: "Inter",sans-serif;
+    font-weight: 400;
+    font-style: italic;
+    margin: 0 0 8px;
+    font-size: 18px;
+    color: rgba(243,233,211,0.6);
+}
+
+main{
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.links-layout{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.link-row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 18px 24px;
+    border-radius: 14px;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(198,178,138,0.25);
+    transition: transform 0.2s ease;
+}
+
+.link-row:hover{
+    border-color: rgba(198,178,138,0.55);
+    transform: translateY(-2px);
+}
+
+.link-label{
+    margin: 0;
+    font-family: "Sintony",sans-serif;
+    font-size: 22px;
+
+}
+
+.link-url{
+    display: inline-block;
+    margin-bottom: 12px;
+    font-family: "JetBrains Mono",sans-serif;
+    font-size: 18px;
+    color: #c6b28a;
+    text-decoration: underline rgba(88, 197, 74, 0.55);
+    transition: transform 0.2s ease;
+}
+
+.link-url:hover{
+    transform: translateY(-2px);
+}
