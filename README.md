@@ -22,6 +22,15 @@ My personal developer portfolio, designed from scratch in Figma and hand-coded i
 
 - **Polish** — Responsive mobile tweaks and merging shared CSS rules into `styles.css`. Currently I have like seperate page styles cuz they glitch when I was trying to do everything in single styles.css file
 
+## Screenshots
+
+![Landing Page](assets/landing.png)
+![About Page](assets/about.png)
+
+## AI Usage
+
+No AI-generated code or designs. I only used AI as a tutor to explain CSS concepts and spot syntax bugs while writing all the HTML and CSS myself.
+
 ## Run Locally
 1. Clone my repo from github
 2. Host it with extensions like live server or similar plugins from vscode
