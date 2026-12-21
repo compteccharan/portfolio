@@ -15,7 +15,7 @@ copyDevBtn.addEventListener("click",()=>{
     copyDevBtn.textContent="Copied!";
     setTimeout(()=>{
         copyDevBtn.textContent="Copy";
-    });
+    },1500);
 });
 
 const copyLinkyBtn=document.getElementById("copy-linky");
@@ -45,5 +45,3 @@ copyMailBtn.addEventListener("click", () => {
         copyMailBtn.textContent="Copy";
     },1500);
 });
-
-
