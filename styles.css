@@ -29,6 +29,11 @@ body{
     color: #F3E9D3;
 }
 
+.nav-link.active{
+    background: rgba(30,58,56,0.7);
+    border: 1px solid rgba(198,178,138,0.35);
+}
+
 .nav-link:hover{
     background: rgba(255,255,255,0.06);
 }
