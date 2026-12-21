@@ -1,0 +1,47 @@
+.not-found {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 16px;
+}
+.not-found-card {
+    max-width: 560px;
+    text-align: center;
+    padding: 40px 32px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(198, 178, 138, 0.35);
+}
+
+.error-code {
+    margin: 0 0 8px;
+    font-family: "Instrument Serif", serif;
+    font-size: 112px;
+    line-height: 1;
+    color: #c6b28a;
+}
+.error-title {
+    margin: 0 0 16px;
+    font-family: "Sintony", sans-serif;
+    font-size: 26px;
+    color: #f3e9d3;
+}
+.error-msg {
+    margin: 0 0 28px;
+    font-family: "Iceberg", sans-serif;
+    font-size: 19px;
+    line-height: 1.6;
+    color: rgba(243, 233, 211, 0.85);
+}
+.home-btn {
+    display: inline-block;
+    padding: 10px 22px;
+    border-radius: 999px;
+    border: 1px solid rgba(198, 178, 138, 0.45);
+    font-family: "JetBrains Mono", monospace;
+    font-size: 14px;
+    color: #c6b28a;
+    text-decoration: none;
+    transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
