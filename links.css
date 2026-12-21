@@ -45,8 +45,7 @@ main{
 
 .link-url{
     display: inline-block;
-    margin-bottom: 12px;
-    font-family: "JetBrains Mono",sans-serif;
+    font-family: "JetBrains Mono",monospace;
     font-size: 18px;
     color: #c6b28a;
     text-decoration: underline rgba(88, 197, 74, 0.55);
@@ -64,6 +63,13 @@ main{
     padding: 5px 10px;
     border-radius: 999px;
     color: #c6b28a;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.copy-btn:hover{
+    border-color: rgba(88, 197, 74, 0.55);
+    transform: translateY(-2px);
 }
 
 @media (max-width: 768px){
@@ -72,6 +78,7 @@ main{
         align-items: flex-start;
         gap: 6px;
         padding: 16px 18px;
+        position: relative;
     }
     .link-label{
         font-size: 18px;
@@ -79,5 +86,10 @@ main{
     .link-url{
         font-size: 14px;
         word-break: break-all;
+    }
+    .copy-btn{
+        position: absolute;
+        top: 25px;
+        right: 18px;
     }
 }
