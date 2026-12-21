@@ -28,10 +28,12 @@ copyLinkyBtn.addEventListener("click", () => {
     },1500);
 });
 
-const copyResBtn=document.getElementById("click", ()=>{
+const copyResBtn=document.getElementById("copy-res");
+
+copyResBtn.addEventListener.writeText("click", ()=>{
     navigator.clipboard.writeText("https://charancodes.com/resume");
     copyResBtn.textContent="Copied!";
-    setTimeout( ()=> {
+    setTimeout(()=> {
         copyResBtn.textContent="Copy";
     },1500);
 });
